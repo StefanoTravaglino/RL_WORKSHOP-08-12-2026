@@ -1,0 +1,46 @@
+/* Coding page: built on the theory-* components from styles.css. */
+.theory-view code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--mint-dark); overflow-wrap: anywhere; }
+.theory-view main, #libraries, #notebooks { padding-bottom: 110px; }
+
+/* Pipeline: reuses the sequence-formula box */
+.lib-pipeline { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; font: inherit; }
+.lib-pipeline > div { padding: 8px 13px; border: 1px solid #c8ded2; background: #e8f4ee; text-align: center; }
+.lib-pipeline > div.lib-agent { background: var(--ink); border-color: var(--ink); }
+.lib-pipeline small { display: block; color: var(--mint-dark); font-size: 10px; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.lib-pipeline b { font: 500 18px Georgia, serif; color: var(--ink); }
+.lib-pipeline .lib-agent small { color: var(--mint); }
+.lib-pipeline .lib-agent b { color: var(--white); }
+
+/* Library selector: same look as the finance scenario switch */
+.lib-switch { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.lib-switch button { border: 1px solid var(--line); border-radius: 12px; background: transparent; padding: 10px 18px; color: var(--ink); font-weight: 750; cursor: pointer; }
+.lib-switch button.active { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
+.lib-panel { align-items: start; }
+.lib-panel[hidden] { display: none; }
+.lib-panel .theory-card > p { margin-bottom: 8px; }
+.lib-where { font-size: 12px !important; color: var(--mint-dark) !important; font-weight: 700; }
+.lib-table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 13px; }
+.lib-table th { padding: 0 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 10px; letter-spacing: .1em; text-align: left; text-transform: uppercase; }
+.lib-table td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); color: #425356; vertical-align: top; }
+.lib-table td:first-child { width: 50%; }
+
+/* Code example: same frame as the formula boxes */
+.code-box { border: 1px solid var(--mint-dark); background: #f7fbf9; }
+.code-box-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px 0 20px; }
+.code-box-bar .formula-label { margin: 0; }
+.copy-code { border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--ink); padding: 4px 11px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.code-box pre { margin: 0; padding: 12px 20px 20px; overflow-x: auto; }
+.code-box pre code { font: 12.5px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); white-space: pre; overflow-wrap: normal; }
+
+/* Notebook cards */
+.theory-card .symbol { margin-bottom: 12px; }
+.nb-card { display: flex; flex-direction: column; min-height: 0; }
+.nb-card .formula-label { margin: 0 0 6px; color: var(--mint-dark); font-size: 10px; }
+.nb-actions { margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.nb-link { color: var(--mint-dark); font-size: 13px; font-weight: 750; }
+.theory-note code { font-size: 12px; }
+
+.lib-panel > * { min-width: 0; }
+@media (max-width: 900px) { .theory-grid.two, .theory-grid.three { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 680px) { .theory-section { padding: 18px; } .lib-pipeline i { display: none; } .lib-pipeline > div { flex: 1 1 40%; } }
